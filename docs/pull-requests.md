@@ -9,3 +9,4 @@ Resolving review comments and pushing updates keeps the pull request synchronize
 Example commands:
 1. `git fetch origin`
 2. `git switch feature/pull-requests`
+3. `git push -u origin feature/pull-requests`
