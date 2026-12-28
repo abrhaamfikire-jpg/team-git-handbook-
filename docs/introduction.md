@@ -9,3 +9,4 @@ Practicing branching and pull requests early prepares students for real software
 Example commands:
 1. `git status`
 2. `git log --oneline`
+3. `git switch -c feature/introduction`
