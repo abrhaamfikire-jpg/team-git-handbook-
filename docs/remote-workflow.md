@@ -9,3 +9,4 @@ Syncing regularly prevents drift between local clones and the shared main branch
 Example commands:
 1. `git remote -v`
 2. `git pull origin main`
+3. `git push -u origin feature/remote-workflow`
