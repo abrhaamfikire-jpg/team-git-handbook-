@@ -9,3 +9,4 @@ Inspecting diffs and commit logs helps catch mistakes before sharing branches wi
 Example commands:
 1. `git add docs/basic-commands.md`
 2. `git commit -m "Add basic-commands page"`
+3. `git diff HEAD~1`
