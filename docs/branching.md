@@ -9,3 +9,4 @@ Merging integrates completed and reviewed changes back into the shared project h
 Example commands:
 1. `git switch -c feature/branching`
 2. `git branch -a`
+3. `git log --oneline --graph`
